@@ -19,17 +19,18 @@
     "power":"15 HP is best for this machine. However can also work on 12 HP."
     ,
     "video":"https://youtu.be/qZGHfDGBSiI",
-    "page":"oil_expeller.html"
+    "page":"/oil-expeller/"
     
 },
 {
-    "name":"Wheat Grinder/Atta Chakki (50 number)", 
+    "name":"Wheat Grinder/Atta Chakki",
     "imageout":"images/Chakki-New-removebg-preview.png",
-    "imagein":"images/chakki50.jpeg",
+    "imagein":"images/Chakki-New-removebg-preview.png",
     "price":"Rs.75,000",
 
     "commonname":"chakki50",
     "common":"flour",
+    "sizes":["50 number","45/50","37/50","23/45"],
     "disc":"Wheat Grinder Machine 50 Number is the standard size Grinding machines. These are used all over Pakistan .In past, Stones were used to grind the wheat. Now, In the Updated version of these machines we are using Blades instead of stones as they are more Efficient, Productive and easily Replaceable.",
    
     "prodcap":"320 Kg/H - 400 Kg/H (15 Hp)",
@@ -41,30 +42,12 @@
     
     "connection":"Three Phase Connection is must.",
     "power":"15 HP is best for this machine ,can also work on 10 HP.",
-    "page":"wheat_grinder_50.html"    
-},
-{
-    "name": "Wheat Grinder/Atta Chakki (23/45)", 
-    "imageout":"images/chakki23-removebg-preview(1).png",
-    "imagein":"images/chakki23-removebg-preview(1).png",
-    
-    "price":"Rs.35,000",
-    "commonname":"chakki23",
-    "common":"flour",
-    "disc":"Atta Chakki number 23/45 is a Smaller version of full size Machine. Mostly it is used to grind Red Peppers. This size is best for work on small scale.",
-
-    "prodcap":"80 Kg/h - 100 Kg/h (on 2 HP motor)",
-    "color":"Green,Silver (can also be painted on order)",
-    "Guarantee":"No Vibration, Smooth Performance, No Heating Problem.",
-    "reqpower":"2 HP - 3 HP",
-    "page":"wheat_grinder_23-45.html"  
-
-    
+    "page":"/wheat-grinder/"
 },
 {
     "name":"Wheat Grader(Chan'na)",
     "imageout":"images/channa-removebg-preview-removebg-preview.png",
-    "imagein":"images/Channa 2.jpeg",
+    "imagein":"images/channa-removebg-preview-removebg-preview.png",
     
     "price":"Rs.50,000",
     "commonname":"channa",
@@ -75,7 +58,7 @@
     "weight":"2 Hp - 3 HP ",
     "color":"Beige,Silver",
     "speed":"900 RPM",
-    "page":"wheat_grader.html"  
+    "page":"/wheat-grader/"
 },
 {
     "name":"Livestock Feed Pellet (Wanda) Machine",
@@ -89,6 +72,6 @@
     "power":"15 HP is best for this machine",
   
     "video":"https://youtu.be/yeII1295TAM",
-    "page":"livestock_feed_pellet.html"  
+    "page":"/livestock-feed-pellet/"
 }
 ]

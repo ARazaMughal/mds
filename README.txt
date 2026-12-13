@@ -1,32 +1,28 @@
-Forty by HTML5 UP
-html5up.net | @ajlkn
-Free for personal and commercial use under the CCA 3.0 license (html5up.net/license)
+MDS Engineering Works
 
+The website uses React, React Router and Vite. Internal page navigation does not
+reload the site. Clean URLs can be opened directly; older .html links redirect
+to the matching clean URL.
 
-This is Forty, my latest and greatest addition to HTML5 UP and, per its incredibly
-creative name, my 40th (woohoo)! It's built around a grid of "image tiles" that are
-set up to smoothly transition to secondary landing pages (for which a separate page
-template is provided), and includes a number of neat effects (check out the menu!),
-extra features, and all the usual stuff you'd expect. Hope you dig it!
+The language switch in the navigation offers English and Urdu. Urdu pages use
+right-to-left layout and Urdu typography. The home and oil-expeller pages share
+the teal palette; chakki pages retain their green palette.
 
-Demo images* courtesy of Unsplash, a radtastic collection of CC0 (public domain) images
-you can use for pretty much whatever.
+Development:
+  npm install
+  npm run dev
 
-(* = not included)
+Production build:
+  npm run build
 
-AJ
-aj@lkn.io | @ajlkn
+The static site output is written to dist/. Deploy the contents of dist/ to the
+web server's document root. Do not deploy the repository root: index.html there
+loads /src/main.jsx for Vite development, and static web servers cannot run that
+uncompiled JSX source. The build output's index.html instead loads compiled
+JavaScript and CSS from dist/assets/.
 
-
-Credits:
-
-	Demo Images:
-		Unsplash (unsplash.com)
-
-	Icons:
-		Font Awesome (fontawesome.io)
-
-	Other:
-		jQuery (jquery.com)
-		Scrollex (github.com/ajlkn/jquery.scrollex)
-		Responsive Tools (github.com/ajlkn/responsive-tools)
+GitHub Pages deployment:
+  In repository Settings > Pages, set the source to GitHub Actions.
+  The workflow in .github/workflows/pages.yml builds on pushes to master and
+  publishes dist/. It copies CNAME into the artifact to preserve the custom
+  domain. Cloudflare access is not needed for this GitHub Pages deployment.
